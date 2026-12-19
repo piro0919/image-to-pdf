@@ -83,9 +83,9 @@
   ],
   "dependencies": {
     "@ai-sdk/anthropic": "^4.0.121",
-    "@ai-sdk/google": "^4.0.141",
+    "@ai-sdk/google": "^4.0.142",
     "@ai-sdk/openai": "^4.0.136",
-    "ai": "^7.1.7"
+    "ai": "^7.1.8"
   },
   "packageManager": "pnpm@11.29.1"
 }
