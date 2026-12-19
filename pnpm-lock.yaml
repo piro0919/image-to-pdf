@@ -12,13 +12,13 @@ importers:
         specifier: ^4.0.121
         version: 4.0.125(zod@4.6.7)
       '@ai-sdk/google':
-        specifier: ^4.0.141
+        specifier: ^4.0.142
         version: 4.0.145(zod@4.6.7)
       '@ai-sdk/openai':
         specifier: ^4.0.136
         version: 4.0.140(zod@4.6.7)
       ai:
-        specifier: ^7.1.7
+        specifier: ^7.1.8
         version: 7.1.14(zod@4.6.7)
     devDependencies:
       '@commitlint/cli':
