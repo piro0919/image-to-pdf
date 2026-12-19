@@ -38,7 +38,7 @@
     "prettier": "^3.10.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "secretlint": "^13.1.0",
+    "secretlint": "^14.1.0",
     "tailwindcss": "^4.3.5",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitest": "^5.1.2"
@@ -87,5 +87,5 @@
     "@ai-sdk/openai": "^4.0.136",
     "ai": "^7.1.7"
   },
-  "packageManager": "pnpm@11.29.1"
+  "packageManager": "pnpm@12.29.0"
 }
