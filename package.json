@@ -82,10 +82,10 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@ai-sdk/anthropic": "^4.0.128",
+    "@ai-sdk/anthropic": "^4.0.129",
     "@ai-sdk/google": "^4.0.149",
-    "@ai-sdk/openai": "^4.0.144",
-    "ai": "^7.1.20"
+    "@ai-sdk/openai": "^4.0.145",
+    "ai": "^7.1.22"
   },
   "packageManager": "pnpm@11.29.1"
 }
